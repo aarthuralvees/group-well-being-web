@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Group Wellbeing",
+  "version": "0.1.0",
+  "description": "Compete with friends on who spends the least time on social media. Only minutes per tracked site are shared.",
+  "permissions": ["tabs", "idle", "alarms", "storage"],
+  "host_permissions": ["https://*.supabase.co/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_popup": "popup.html", "default_title": "Group Wellbeing" },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  }
+}

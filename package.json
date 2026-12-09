@@ -1,0 +1,18 @@
+{
+  "name": "group-wellbeing-web",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["website", "extension"],
+  "scripts": {
+    "dev:web": "npm run dev -w website",
+    "dev:ext": "npm run dev -w extension",
+    "build:ext": "npm run build -w extension && node scripts/zip-extension.mjs",
+    "build:web": "npm run build -w website",
+    "build": "npm run build:ext && npm run build:web",
+    "typecheck": "npm run typecheck -w website && npm run typecheck -w extension",
+    "icons": "node scripts/make-icons.mjs"
+  },
+  "devDependencies": {
+    "adm-zip": "^0.5.16"
+  }
+}
